@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAM EVEREST ENTERPRISE | MVO Most Valuable Offer</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            background: #0a0a0a;
+            color: #ffffff;
+            line-height: 1.7;
+        }
+
+        nav {
+            position: fixed; top: 0; width: 100%;
+            background: rgba(10, 10, 10, 0.96);
+            backdrop-filter: blur(16px);
+            z-index: 1000; padding: 22px 0; text-align: center;
+            border-bottom: 1px solid rgba(200, 16, 46, 0.15);
+        }
+
+        nav a {
+            color: #ffffff; margin: 0 40px; text-decoration: none;
+            font-weight: 600; letter-spacing: 1.8px; font-size: 1.05rem;
+            transition: color 0.3s ease;
+        }
+        nav a:hover { color: #c8102e; }
+
+        header {
+            height: 100vh;
+            background: linear-gradient(rgba(10,10,10,0.88), rgba(10,10,10,0.92)), 
+                        url('https://via.placeholder.com/1920x1080/111111/ffffff?text=SAM+EVEREST+ENTERPRISE') center/cover no-repeat;
+            display: flex; align-items: center; justify-content: center; text-align: center;
+        }
+
+        .hero-content { max-width: 920px; padding: 0 20px; }
+        .hero-content h1 {
+            font-size: 5.4rem; font-weight: 700; letter-spacing: 9px;
+            margin-bottom: 28px; text-shadow: 0 0 50px rgba(200, 16, 46, 0.6);
+        }
+        .hero-content p { font-size: 1.95rem; color: #cccccc; margin-bottom: 55px; }
+
+        .btn {
+            background: #c8102e; color: white; padding: 19px 58px;
+            font-size: 1.2rem; text-decoration: none; border-radius: 60px;
+            display: inline-block; transition: all 0.4s ease;
+            box-shadow: 0 0 30px rgba(200, 16, 46, 0.5); font-weight: 600;
+        }
+        .btn:hover { background: #ff1e3d; transform: translateY(-5px); }
+
+        section { padding: 140px 20px; max-width: 1200px; margin: 0 auto; }
+
+        h2 {
+            font-size: 3.6rem; text-align: center; margin-bottom: 95px; position: relative;
+        }
+        h2::after {
+            content: ''; position: absolute; bottom: -28px; left: 50%;
+            transform: translateX(-50%); width: 95px; height: 4px; background: #c8102e;
+        }
+
+        .about-text {
+            font-size: 1.45rem; max-width: 880px; margin: 0 auto;
+            text-align: center; color: #cccccc;
+        }
+
+        .product-section { background: #111111; }
+
+        .product-container {
+            display: flex; align-items: center; gap: 80px;
+            max-width: 1100px; margin: 0 auto;
+        }
+
+        .product-image { flex: 1; max-width: 480px; }
+        .product-image img {
+            width: 100%; border-radius: 20px;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+            border: 1px solid rgba(200, 16, 46, 0.2);
+        }
+
+        .product-info { flex: 1; }
+        .product-info h3 { font-size: 2.8rem; margin-bottom: 25px; line-height: 1.1; }
+        .product-info .tag {
+            display: inline-block; background: rgba(200, 16, 46, 0.15);
+            color: #c8102e; padding: 8px 22px; border-radius: 50px;
+            font-size: 0.95rem; font-weight: 600; margin-bottom: 25px;
+        }
+        .product-info p { font-size: 1.25rem; color: #cccccc; margin-bottom: 35px; line-height: 1.8; }
+
+        .product-features { list-style: none; margin-bottom: 45px; }
+        .product-features li {
+            font-size: 1.15rem; margin-bottom: 14px; padding-left: 35px;
+            position: relative; color: #ddd;
+        }
+        .product-features li:before {
+            content: "→"; position: absolute; left: 0; color: #c8102e; font-weight: bold;
+        }
+
+        footer { background: #050505; padding: 95px 20px; text-align: center; border-top: 1px solid #222; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#about">About Us</a>
+        <a href="#product">The eBook</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Hero -->
+    <header>
+        <div class="hero-content">
+            <h1>SAM EVEREST ENTERPRISE</h1>
+            <p>Premium Digital Products for Business Growth</p>
+            <a href="#product" class="btn">GET THE MVO eBOOK</a>
+        </div>
+    </header>
+
+    <!-- About -->
+    <section id="about">
+        <h2>ABOUT US</h2>
+        <p class="about-text">
+            Sam Everest Enterprise is a premium digital education platform based in Malaysia. 
+            We create and sell high-quality eBooks and online courses designed to help entrepreneurs 
+            build stronger offers, attract the right customers, and grow their business with clarity and confidence.
+        </p>
+    </section>
+
+    <!-- Product Section (Only 1 Product) -->
+    <section id="product" class="product-section">
+        <h2>THE MVO MOST VALUABLE OFFER</h2>
+        
+        <div class="product-container">
+            
+            <!-- High-Tech Cover Image -->
+            <div class="product-image">
+                <img src="mvo-cover.jpg" alt="MVO Most Valuable Offer eBook Cover">
+            </div>
+            
+            <div class="product-info">
+                <span class="tag">PREMIUM DIGITAL eBOOK</span>
+                
+                <h3>How to Make Customers Want Your Product Right Now</h3>
+                
+                <p>
+                    Even if nobody knows your brand yet.<br><br>
+                    A practical, step-by-step guide for products, services, and digital offers. 
+                    Learn how to build offers that make people think <strong>“This is exactly what I need.”</strong>
+                </p>
+                
+                <ul class="product-features">
+                    <li>Find painful problems people want solved now</li>
+                    <li>Define your one ideal customer clearly</li>
+                    <li>Create free offers that get attention fast</li>
+                    <li>Build paid offers that feel easy to say yes to</li>
+                    <li>Put your offer on your website the right way</li>
+                    <li>Use it in ads and social content effectively</li>
+                    <li>Increase conversions with trust & clarity</li>
+                    <li>Get the complete MVO Checklist</li>
+                </ul>
+                
+                <a href="#" class="btn">DOWNLOAD THE eBOOK</a>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>CONTACT US</h2>
+        <div style="text-align:center; font-size:1.5rem;">
+            <p><strong>Address:</strong><br>NO 2 KEDAI PLB 43650 B.B.BANGI, MALAYSIA</p>
+            <br>
+            <p><strong>Email:</strong><br>
+            <a href="mailto:sameerzakri.everest@gmail.com" style="color:#c8102e;">sameerzakri.everest@gmail.com</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 SAM EVEREST ENTERPRISE. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
